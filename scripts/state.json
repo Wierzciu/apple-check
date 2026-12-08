@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "kind": "xcode",
+      "version": "27.3",
+      "build": "27C47",
+      "channel": "rc",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "107b9ef257859e242afa29378ebaab7a76867c727578efe17a589d1dadc4c788"
+    },
+    {
+      "kind": "iOS",
+      "version": "27.3",
+      "build": "24C65",
+      "channel": "rc",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "641f828a39c12cab88186b600a387faf28f8d490451a48c2101c77e8f44c17ed"
+    },
+    {
+      "kind": "iPadOS",
+      "version": "27.3",
+      "build": "24C65",
+      "channel": "rc",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "a3ed82addb45f4b3c1e9559d74cb51383a576aaa774cdb9de5cd76f7fdc30185"
+    },
+    {
+      "kind": "macOS",
+      "version": "27.3",
+      "build": "26C60",
+      "channel": "rc",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "ae2b581b7731d526f8c33ae0e26f21d7aa95741619386a08b382d3d9c0b01316"
+    },
+    {
+      "kind": "tvOS",
+      "version": "27.3",
+      "build": "24K311",
+      "channel": "rc",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "b3783340a7d561efb8a11f12b080902a12699af091c8ca966bcc0717bd8bd2bb"
+    },
+    {
+      "kind": "watchOS",
+      "version": "27.3",
+      "build": "24S309",
+      "channel": "rc",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "8716f89b6afe20f9c011f56979527a2ef04300433270ff347611d0d97029ba50"
+    },
+    {
+      "kind": "iPadOS",
+      "version": "26.7.4",
+      "build": "23H226",
+      "channel": "release",
+      "betaNumber": null,
+      "publishedAt": "2026-12-07T18:00:00+00:00",
+      "status": "announce_first",
+      "deviceIdentifier": null,
+      "hash": "dfb90f25dc6b71fce64160a5b87065a9ba070c8b2c371c688c18fda3efc0c8b7"
+    },
+    {
       "kind": "iOS",
       "version": "27.3",
       "build": "24C5058a",
